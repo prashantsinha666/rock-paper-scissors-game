@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rock Paper Scissors Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Home Page -->
+  <div id="home" class="active">
+    <h1 class="main-title">🪨 Rock Paper Scissors ✂️</h1>
+    <p class="tagline">Welcome to the classic game! Best of 5 rounds.</p>
+    <button class="play-btn" onclick="startGame()">🎮 Click to Play</button>
+  </div>
+
+  <!-- Game Page -->
+  <div id="game">
+    <h1>Choose Your Weapon!</h1>
+    <div id="buttons">
+      <button onclick="play('rock')">
+        <img src="https://img.icons8.com/color/96/rock.png" alt="rock">
+      </button>
+      <button onclick="play('paper')">
+        <img src="https://img.icons8.com/color/96/paper.png" alt="paper">
+      </button>
+      <button onclick="play('scissors')">
+        <img src="https://img.icons8.com/color/96/scissors.png" alt="scissors">
+      </button>
+    </div>
+    <pre id="output">Round 1: Make your move!</pre>
+    <div id="after-game-buttons" style="display: none;">
+      <button class="play-btn" onclick="resetGame()">🔁 Replay</button>
+      <button class="play-btn" onclick="goHome()">🏠 Home</button>
+      <a href="mailto:yourname@email.com" class="play-btn">📩 Contact Developer</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
