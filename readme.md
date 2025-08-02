@@ -7,7 +7,7 @@ Perfect for beginners to understand basic concepts like **loops, conditions, arr
 
 ### 🔥 Live Preview
 
-(You can host it on GitHub Pages or Netlify and add the link here.)
+https://prashantsinha666.github.io/rock-paper-scissors-game
 
 ---
 
